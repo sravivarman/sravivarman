@@ -1,6 +1,6 @@
 ### Welcome
 * 👋 Hello, I’m Ravivarman Shanmugasundaram
-* 👩🏽‍🎓 I'm a PhD in Power Electronics and Drives.
+* 👩🏽‍🎓 I'm holding a PhD in Power Electronics and Drives.
 * 
 * 👀 I’m interested in ...
 * 🌱 I’m currently learning ...
