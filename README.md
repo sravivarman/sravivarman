@@ -45,6 +45,7 @@ Free simulations that run in your browser, with nothing to install:
 **Today's koi**
 
 <!-- koi-line:start -->
+cruise today · 5-week streak · 1,187 contributions
 <!-- koi-line:end -->
 
 *Learn, While You Can...*
